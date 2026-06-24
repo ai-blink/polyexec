@@ -1,0 +1,18 @@
+{
+  "name": "polyexec",
+  "displayName": "polyexec",
+  "description": "Isolated multi-language code execution + context-isolated web KB (FTS5/BM25). Zero native deps, Windows-first.",
+  "version": "1.0.0",
+  "author": { "name": "ai-blink" },
+  "license": "MIT",
+  "keywords": ["mcp", "code-execution", "sandbox", "fts5", "context-isolation", "windows"],
+  "mcpServers": {
+    "polyexec": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/dist/index.js"],
+      "env": {
+        "EXEC_SERVER_DB": "${CLAUDE_PLUGIN_DATA}/kb.db"
+      }
+    }
+  }
+}

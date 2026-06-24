@@ -1,0 +1,15 @@
+# runtime deps — installed on first session via SessionStart hook (A-2)
+node_modules/
+
+# local KB (runtime DB lives in ${CLAUDE_PLUGIN_DATA} on installed plugins)
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# logs / scratch
+*.log
+
+# internal dev/handoff docs — not for public release (reference local setup)
+RELEASE-PROMPT.md
+PLUGIN-PLAN.md

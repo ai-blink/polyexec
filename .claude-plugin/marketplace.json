@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ai-blink-polyexec",
+  "owner": { "name": "ai-blink" },
+  "metadata": {
+    "description": "polyexec — isolated multi-language code execution + context-isolated web KB"
+  },
+  "plugins": [
+    {
+      "name": "polyexec",
+      "source": "./",
+      "description": "Isolated multi-language code execution + context-isolated web KB (FTS5/BM25). Zero native deps, Windows-first.",
+      "version": "1.0.0",
+      "author": { "name": "ai-blink" },
+      "license": "MIT",
+      "keywords": ["mcp", "code-execution", "sandbox", "fts5", "context-isolation", "windows"],
+      "category": "productivity"
+    }
+  ]
+}
